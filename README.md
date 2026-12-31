@@ -1,26 +1,9 @@
-<p align="center">
-  <source
-    media="(prefers-color-scheme: dark)"
-    srcset="
-      https://readme-typing-svg.demolab.com?font=&weight=600&size=40&pause=1000&color=FFFFFF&center=true&vCenter=true&random=false&width=435&height=60&lines=I+LOVE+OPEN+SOURCE
-    "
-  />
-  <source
-    media="(prefers-color-scheme: light)"
-    srcset="
-      https://readme-typing-svg.demolab.com?font=&weight=600&size=40&pause=1000&color=000000&center=true&vCenter=true&random=false&width=435&height=60&lines=I+LOVE+OPEN+SOURCE
-    "
-  />
-  <img
-    alt="Star History Chart"
-    src="https://readme-typing-svg.demolab.com?font=&weight=600&size=40&pause=1000&color=FFFFFF&center=true&vCenter=true&random=false&width=435&height=60&lines=I+LOVE+OPEN+SOURCE"
-  />
-</p>
   
 <h1 align="center">Hi 👋, I'm BobdaProgrammer</h1>
-<h3 align="center">I like making cool projects</h3>
 <div style="width:100%; text-align: center;">
-<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bobdaprogrammer&theme=onedark" alt="bobdaprogrammer"/></a> <a href="https://ko-fi.com/Z8Z3WOCI2">
+<p align="center"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=bobdaprogrammer&theme=onedark" alt="bobdaprogrammer"/></a> 
+  
+  <a href="https://ko-fi.com/Z8Z3WOCI2">
   <img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="ko-fi">
 </a></p>
 </div>
